@@ -1,0 +1,488 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NexaFyrez - Everything you want, right here.</title>
+    <meta name="description" content="NexaFyrez is your go-to for modern, feature-rich link-in-bio pages and fast, secure file hosting" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Noto+Sans:wght@300;400;500;600;700;800;900&family=Poppins:wght@300;400;500;600;700;800;900&family=Outfit:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Animated Background Particles -->
+    <div class="bg-particles" id="bgParticles"></div>
+
+    <!-- ═══ LOGIN / LANDING PAGE ═══ -->
+    <div id="loginSection" class="landing-page">
+      <!-- Navigation Bar -->
+      <nav class="navbar">
+        <div class="nav-logo">
+          <img src="assets/nf-logo.svg" alt="NexaFyrez" class="logo-img" />
+          <span class="logo-text">NexaFyrez</span>
+        </div>
+        <div class="nav-links">
+          <a href="#" class="nav-link">Help Center</a>
+          <a href="https://discord.gg/nexafyrez" target="_blank" class="nav-link">Discord</a>
+          <a href="#" class="nav-link">Pricing</a>
+          <button id="navDashboardBtn" class="nav-dashboard-btn">Dashboard</button>
+        </div>
+      </nav>
+
+      <!-- Hero Section -->
+      <section class="hero">
+
+        <h1 class="hero-title">
+          Everything you want,<br />
+          <span class="hero-highlight">right here.</span>
+        </h1>
+        <p class="hero-subtitle">
+          NexaFyrez is your go-to for modern, feature-rich link-in-bio pages and fast, secure file hosting
+        </p>
+        <div class="hero-buttons">
+          <button id="discordLoginBtn" class="btn-discord-login">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="white">
+              <path d="M20.317 4.3698a19.7913 19.7913 0 00-4.8851-1.5152.0741.0741 0 00-.0785.0371c-.211.3753-.4447.8648-.6083 1.2495-1.8447-.2762-3.68-.2762-5.4868 0-.1636-.3933-.4058-.8742-.6177-1.2495a.077.077 0 00-.0785-.037 19.7363 19.7363 0 00-4.8852 1.515.0699.0699 0 00-.0321.0277C.5334 9.0458-.319 13.5799.0992 18.0578a.0824.0824 0 00.0312.0561c2.0528 1.5076 4.0413 2.4228 5.9929 3.0294a.0777.0777 0 00.0842-.0276c.4616-.6304.8731-1.2952 1.226-1.9942a.076.076 0 00-.0416-.1057c-.6528-.2476-1.2743-.5495-1.8722-.8923a.077.077 0 01-.0076-.1277c.1258-.0943.2517-.1923.3718-.2914a.0743.0743 0 01.0776-.0105c3.9278 1.7933 8.18 1.7933 12.0614 0a.0739.0739 0 01.0785.0095c.1202.099.246.1981.3728.2924a.077.077 0 01-.0066.1276 12.2986 12.2986 0 01-1.873.8914.0766.0766 0 00-.0407.1067c.3604.698.7719 1.3628 1.225 1.9932a.076.076 0 00.0842.0286c1.961-.6067 3.9495-1.5219 6.0023-3.0294a.077.077 0 00.0313-.0552c.5004-5.177-.8382-9.6739-3.5485-13.6604a.061.061 0 00-.0312-.0286zM8.02 15.3312c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9555-2.4189 2.157-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.9555 2.4189-2.1569 2.4189zm7.9748 0c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9554-2.4189 2.1569-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.9460 2.4189-2.1568 2.4189z"/>
+            </svg>
+            <span>Login with Discord</span>
+          </button>
+
+        </div>
+      </section>
+
+      <!-- Floating showcase cards -->
+      <div class="showcase-section">
+        <div class="showcase-card showcase-card-1">
+          <div class="card-glow"></div>
+          <div class="card-content">
+            <div class="card-icon">🎨</div>
+            <h3>Custom Profiles</h3>
+            <p>Design your unique profile page</p>
+          </div>
+        </div>
+        <div class="showcase-card showcase-card-2">
+          <div class="card-glow"></div>
+          <div class="card-content">
+            <div class="card-icon">🔗</div>
+            <h3>Link-in-Bio</h3>
+            <p>All your links in one place</p>
+          </div>
+        </div>
+        <div class="showcase-card showcase-card-3">
+          <div class="card-glow"></div>
+          <div class="card-content">
+            <div class="card-icon">☁️</div>
+            <h3>File Hosting</h3>
+            <p>Fast & secure uploads</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ═══ DASHBOARD SECTION (shown after login) ═══ -->
+    <div class="dashboard-wrapper hidden" id="dashboardWrapper">
+      <!-- Same animated background -->
+      <div class="bg-particles"></div>
+      <!-- Background Video -->
+      <video id="bgVideo" class="background-video" autoplay muted loop>
+        <source src="assets/bg-video.mp4" type="video/mp4" />
+      </video>
+
+      <!-- Background Audio -->
+      <audio id="bgAudio" class="background-audio" autoplay muted loop>
+        <source src="assets/bg-music.mp3" type="audio/mpeg" />
+      </audio>
+
+      <!-- Sidebar -->
+      <aside class="dash-sidebar">
+        <div class="sidebar-logo">
+          <img src="assets/nf-logo.svg" alt="NF" class="sidebar-logo-img" />
+          <span class="sidebar-logo-text">NexaFyrez</span>
+        </div>
+
+        <div class="sidebar-user">
+          <div class="sidebar-avatar-wrapper">
+            <img id="sidebarAvatar" src="" alt="Avatar" class="sidebar-avatar" />
+            <img id="sidebarDecorationImg" src="" alt="" class="sidebar-decoration" style="display:none" />
+            <span id="sidebarStatusDot" class="sidebar-status-dot status-offline"></span>
+          </div>
+          <div class="sidebar-user-info">
+            <span id="sidebarUserName" class="sidebar-username">User</span>
+            <span id="sidebarUserTag" class="sidebar-usertag">@user</span>
+            <span id="sidebarActivity" class="sidebar-activity">No activity</span>
+          </div>
+        </div>
+
+        <nav class="sidebar-nav">
+          <div class="sidebar-nav-section">
+            <span class="sidebar-section-label">Account</span>
+            <a href="#" class="sidebar-link active" data-section="customize">
+              <span class="sidebar-icon">✏️</span> Customize Profile
+            </a>
+            <a href="#" class="sidebar-link" id="viewProfileLink" title="Open Profile">
+              <span class="sidebar-icon">👁️</span> View Profile
+            </a>
+            <button id="copyLinkSidebarBtn" class="sidebar-link">
+              <span class="sidebar-icon">🔗</span> Copy Link
+            </button>
+          </div>
+
+          <div class="sidebar-nav-section">
+            <span class="sidebar-section-label">Features</span>
+            <a href="#" class="sidebar-link" data-section="media">
+              <span class="sidebar-icon">🎬</span> Media &amp; Assets
+            </a>
+            <a href="#" class="sidebar-link" data-section="effects">
+              <span class="sidebar-icon">✨</span> Effects
+            </a>
+            <a href="#" class="sidebar-link" data-section="colors">
+              <span class="sidebar-icon">🎨</span> Colors
+            </a>
+          </div>
+
+          <div class="sidebar-nav-section">
+            <span class="sidebar-section-label">Actions</span>
+            <button id="saveBtn" class="sidebar-link btn-save">
+              <span class="sidebar-icon">💾</span> Save Changes
+            </button>
+            <button id="cancelBtn" class="sidebar-link btn-cancel">
+              <span class="sidebar-icon">↩️</span> Cancel
+            </button>
+          </div>
+        </nav>
+
+        <div class="sidebar-footer">
+          <button id="logoutBtn" class="sidebar-link btn-logout">
+            <span class="sidebar-icon">🚪</span> Logout
+          </button>
+        </div>
+      </aside>
+
+      <!-- Main Content -->
+      <div id="dashboardSection" class="dash-main">
+        <div class="dash-topbar">
+          <h1 class="dash-title">Welcome, <span id="userName">User</span>!</h1>
+          <div class="topbar-activity" id="topbarActivity">
+            <span class="topbar-status-dot status-offline" id="topbarStatusDot"></span>
+            <span class="topbar-activity-text" id="topbarActivityText">Connecting...</span>
+          </div>
+        </div>
+
+        <div class="dash-content">
+          <!-- ═══ Section: Discord Activity ═══ -->
+          <div class="dash-panel activity-panel">
+            <h2 class="panel-title">🎮 Discord Activity</h2>
+            <div class="dash-activity-widget">
+              <div class="dash-activity-avatar-wrap">
+                <img id="dashActivityAvatar" src="" alt="Avatar" class="dash-activity-avatar" />
+                <img id="dashDecorationImg" src="" alt="" class="dash-decoration-ring" style="display:none" />
+                <span class="dash-activity-status-dot status-offline" id="dashStatusDot"></span>
+              </div>
+              <div class="dash-activity-info">
+                <div class="dash-activity-name">
+                  <span id="dashActivityName">Loading...</span>
+                </div>
+                <div class="dash-activity-detail" id="dashActivityDetail">Connecting to Discord...</div>
+                <div class="dash-activity-game" id="dashActivityGame"></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- ═══ Section: Discord Decoration ═══ -->
+          <div class="dash-panel">
+            <h2 class="panel-title">💎 Discord Decoration</h2>
+            <div id="discordDecorationDisplay" class="discord-decoration-preview">
+              <p class="placeholder">Loading decoration...</p>
+            </div>
+          </div>
+
+          <!-- ═══ Section: Selected Decorations Display ═══ -->
+          <div class="dash-panel">
+            <h2 class="panel-title">🎨 Your Decorations</h2>
+            <div id="selectedDecoDisplay" class="decoration-display">
+              <p class="placeholder">No decorations selected</p>
+            </div>
+          </div>
+
+          <!-- ═══ Section: Select Decorations ═══ -->
+          <div class="dash-panel">
+            <h2 class="panel-title">✨ Select Decorations</h2>
+            <div id="decorationsList" class="decorations-grid">
+              <!-- Decorations will load here -->
+            </div>
+          </div>
+
+          <!-- ═══ Section: Assets Uploader ═══ -->
+          <div class="dash-panel" id="section-customize">
+            <h2 class="panel-title">Assets Uploader</h2>
+            <div class="assets-grid">
+              <div class="asset-box">
+                <h3>Background</h3>
+                <div class="asset-upload-area" onclick="document.getElementById('videoUpload').click()">
+                  <input type="file" id="videoUpload" accept="video/*" class="file-input" />
+                  <div class="upload-button">📹 Choose File</div>
+                  <span id="videoUploadStatus" class="upload-status"></span>
+                  <button id="removeVideoBtn" class="remove-media-btn hidden">✕</button>
+                </div>
+              </div>
+              <div class="asset-box">
+                <h3>Audio</h3>
+                <div class="asset-upload-area" onclick="document.getElementById('audioUpload').click()">
+                  <input type="file" id="audioUpload" accept="audio/*" class="file-input" />
+                  <div class="upload-button">🎵 Choose File</div>
+                  <span id="audioUploadStatus" class="upload-status"></span>
+                  <button id="removeAudioBtn" class="remove-media-btn hidden">✕</button>
+                </div>
+              </div>
+              <div class="asset-box">
+                <h3>Profile Avatar</h3>
+                <div class="asset-upload-area avatar-preview">
+                  <img id="userAvatar" src="" alt="Avatar" class="avatar" />
+                  <p id="userTag" class="avatar-tag">@user#0000</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- ═══ Section: Background Effects ═══ -->
+          <div class="dash-panel">
+            <h2 class="panel-title">Background Effects</h2>
+            <div class="toggle-grid">
+              <label class="toggle-card">
+                <span class="toggle-label">🌧️ Rain</span>
+                <div class="nf-toggle">
+                  <input type="checkbox" id="effectRain" />
+                  <span class="nf-toggle-slider"></span>
+                </div>
+              </label>
+              <label class="toggle-card">
+                <span class="toggle-label">🌙 Night Mode</span>
+                <div class="nf-toggle">
+                  <input type="checkbox" id="effectNight" />
+                  <span class="nf-toggle-slider"></span>
+                </div>
+              </label>
+              <label class="toggle-card">
+                <span class="toggle-label">💧 Blur</span>
+                <div class="nf-toggle">
+                  <input type="checkbox" id="effectBlur" />
+                  <span class="nf-toggle-slider"></span>
+                </div>
+              </label>
+              <label class="toggle-card">
+                <span class="toggle-label">📺 Retro TV</span>
+                <div class="nf-toggle">
+                  <input type="checkbox" id="effectRetro" />
+                  <span class="nf-toggle-slider"></span>
+                </div>
+              </label>
+            </div>
+          </div>
+
+          <!-- ═══ Section: Glow Settings ═══ -->
+          <div class="dash-panel">
+            <h2 class="panel-title">Glow Settings</h2>
+            <div class="glow-buttons">
+              <button class="glow-tag active" data-glow="username">✨ Username</button>
+              <button class="glow-tag" data-glow="socials">✨ Socials</button>
+              <button class="glow-tag" data-glow="badges">✨ Badges</button>
+            </div>
+          </div>
+
+          <!-- ═══ Section: Color Customization ═══ -->
+          <div class="dash-panel">
+            <h2 class="panel-title">Color Customization</h2>
+            <div class="color-grid">
+              <div class="color-item">
+                <label>Card Color</label>
+                <div class="color-input-row">
+                  <input type="color" id="cardColor" value="#ffffff" />
+                  <span class="color-hex" id="cardColorHex">#ffffff</span>
+                </div>
+              </div>
+              <div class="color-item">
+                <label>Border Color</label>
+                <div class="color-input-row">
+                  <input type="color" id="cardBorderColor" value="#ffffff" />
+                  <span class="color-hex" id="borderColorHex">#ffffff</span>
+                </div>
+              </div>
+              <div class="color-item">
+                <label>Name Color</label>
+                <div class="color-input-row">
+                  <input type="color" id="nameColor" value="#ffffff" />
+                  <span class="color-hex" id="nameColorHex">#ffffff</span>
+                </div>
+              </div>
+              <div class="color-item">
+                <label>Box Color</label>
+                <div class="color-input-row">
+                  <input type="color" id="boxColor" value="#1a1a2e" />
+                  <span class="color-hex" id="boxColorHex">#1a1a2e</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="slider-row">
+              <label>Card Opacity</label>
+              <input type="range" id="cardOpacity" min="0" max="100" value="85" class="nf-range" />
+            </div>
+            <div class="slider-row">
+              <label>Box Blur</label>
+              <input type="range" id="boxBlur" min="0" max="30" value="10" class="nf-range" />
+            </div>
+          </div>
+
+          <!-- ═══ Section: Profile Info ═══ -->
+          <div class="dash-panel modern-panel">
+            <div class="panel-header">
+              <h2 class="panel-title">✨ Profile Information</h2>
+              <div class="live-indicator">
+                <span class="live-dot"></span>
+                <span>Live</span>
+              </div>
+            </div>
+
+            <!-- Stats Row -->
+            <div class="stats-row">
+              <div class="stat-card">
+                <div class="stat-value">
+                  <span class="stat-number" id="liveViewCount">0</span>
+                  <span class="stat-icon">👁️</span>
+                </div>
+                <div class="stat-label">Profile Views</div>
+              </div>
+              <div class="stat-card">
+                <div class="stat-value">
+                  <span class="stat-number" id="charCount">0</span>
+                  <span class="stat-text">/200</span>
+                </div>
+                <div class="stat-label">Description</div>
+              </div>
+            </div>
+
+            <!-- Bio Input -->
+            <div class="input-group modern-input">
+              <label>
+                <span class="label-icon">💬</span>
+                <span>Your Bio</span>
+              </label>
+              <div class="textarea-wrapper">
+                <textarea id="customDescription" placeholder="Let visitors know who you are..." maxlength="200" rows="4" class="nf-textarea modern-textarea"></textarea>
+                <div class="char-indicator">
+                  <span class="char-current">0</span>/<span class="char-max">200</span>
+                </div>
+              </div>
+              <p class="input-hint">✍️ Tip: Use emojis to make your bio standout!</p>
+            </div>
+
+            <!-- Views Counter -->
+            <div class="input-group modern-input">
+              <label>
+                <span class="label-icon">📊</span>
+                <span>Profile Views Counter</span>
+              </label>
+              <div class="views-input-wrapper">
+                <div class="input-icon">👁️</div>
+                <input type="number" id="profileViews" min="0" value="0" class="nf-input modern-input-field" />
+                <div class="input-label">views</div>
+              </div>
+              <p class="input-hint">🔄 This increments automatically when someone visits your profile!</p>
+            </div>
+
+            <!-- Auto-save Indicator -->
+            <div class="auto-save-indicator" id="autoSaveIndicator">
+              <span class="save-status">✓ Auto-saved</span>
+            </div>
+          </div>
+
+          <!-- ═══ Section: Other Customization ═══ -->
+          <div class="dash-panel">
+            <h2 class="panel-title">Other Customization</h2>
+            <div class="toggle-grid">
+              <label class="toggle-card">
+                <span class="toggle-label">Discord Decoration</span>
+                <div class="nf-toggle">
+                  <input type="checkbox" id="showDiscordDecoration" checked />
+                  <span class="nf-toggle-slider"></span>
+                </div>
+              </label>
+              <label class="toggle-card">
+                <span class="toggle-label">Hide Widget Box</span>
+                <div class="nf-toggle">
+                  <input type="checkbox" id="widgetInvisible" />
+                  <span class="nf-toggle-slider"></span>
+                </div>
+              </label>
+              <label class="toggle-card">
+                <span class="toggle-label">Dashboard Video</span>
+                <div class="nf-toggle">
+                  <input type="checkbox" id="videoToggle" checked />
+                  <span class="nf-toggle-slider"></span>
+                </div>
+              </label>
+              <label class="toggle-card">
+                <span class="toggle-label">Volume Control</span>
+                <div class="nf-toggle">
+                  <input type="checkbox" id="audioToggle" checked />
+                  <span class="nf-toggle-slider"></span>
+                </div>
+              </label>
+            </div>
+            <div class="slider-row">
+              <label>Video Opacity</label>
+              <input type="range" id="videoVolume" min="0" max="100" value="0" class="nf-range" />
+            </div>
+            <div class="slider-row">
+              <label>Audio Volume</label>
+              <input type="range" id="audioVolume" min="0" max="100" value="50" class="nf-range" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="config.js"></script>
+    <script src="discord-auth.js"></script>
+    <script src="app.js"></script>
+    <script>
+      // Floating NF Logos Background
+      function spawnFloatingLogo() {
+        const logo = document.createElement('div');
+        logo.className = 'floating-logo';
+        const img = document.createElement('img');
+        img.src = 'assets/nf-logo.svg';
+        logo.appendChild(img);
+
+        // Random position & size
+        const size = 25 + Math.random() * 35;
+        const left = Math.random() * 100;
+        const duration = 12 + Math.random() * 18;
+        const delay = Math.random() * 2;
+
+        logo.style.left = left + '%';
+        logo.style.bottom = '-60px';
+        logo.style.width = size + 'px';
+        logo.style.height = size + 'px';
+        logo.style.animationDuration = duration + 's';
+        logo.style.animationDelay = delay + 's';
+
+        document.body.appendChild(logo);
+
+        // Remove after animation
+        setTimeout(() => {
+          logo.remove();
+        }, (duration + delay) * 1000);
+      }
+
+      // Spawn logos continuously
+      setInterval(spawnFloatingLogo, 1500);
+      // Spawn initial batch
+      for (let i = 0; i < 8; i++) {
+        setTimeout(spawnFloatingLogo, i * 400);
+      }
+    </script>
+  </body>
+</html>
